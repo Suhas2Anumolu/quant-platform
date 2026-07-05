@@ -12,7 +12,6 @@ This repo implements the full roadmap in one working codebase:
 | 2. Quant-level | Sharpe / Sortino / Max Drawdown / Volatility / Beta / Alpha, Markowitz optimization (`scipy.optimize`) |
 | 3. Research framework | FastAPI service + React/TypeScript dashboard (equity curve, drawdown, trade history, metrics) |
 | 4. Advanced | Factor investing (momentum/vol/value/quality), Monte Carlo (10k paths), walk-forward testing, grid/random search |
-| 5. Resume-worthy | Dockerized: Postgres + FastAPI + React, one `docker-compose up` |
 
 ## Architecture
 
