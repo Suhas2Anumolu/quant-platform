@@ -94,6 +94,10 @@ python test_core_engine.py
 
 Runs every strategy, the backtester, all risk metrics, Markowitz optimization, Monte Carlo, and walk-forward testing against synthetic price data — no database or network required.
 
+## Sample Output 
+<img width="877" height="920" alt="image" src="https://github.com/user-attachments/assets/1f577c18-0a2b-41f1-82d1-268bdab0f199" />
+
+
 ## Why walk-forward testing matters here
 
 Most backtesting projects stop at "the strategy made money in the backtest period." That's close to meaningless on its own — with enough parameters, almost any strategy can be tuned to look good on one fixed historical window. This platform's walk-forward module rolls the train/test window forward repeatedly (train 2019–2022, test 2023; train 2020–2023, test 2024; etc.) and reports in-sample vs. out-of-sample Sharpe side by side, so a strategy that only works in-sample is visible immediately rather than hidden behind one flattering number.
